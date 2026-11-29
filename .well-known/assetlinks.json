@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jarvis.phone",
+      "sha256_cert_fingerprints": [
+        "61:24:38:CE:BB:3C:13:3A:1F:BD:20:89:3F:57:90:FD:4E:BC:CF:FE:8D:A4:DA:AF:51:B1:6C:EB:F1:10:D5:A7"
+      ]
+    }
+  }
+]
